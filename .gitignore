@@ -1,0 +1,24 @@
+.env.dev
+.env.prod
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+data/
+.DS_Store
+Thumbs.db
+
+data/raw/
+data/processed/
+data/weights/
+runs/
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+
+# Логи и кэш
+*.log
+
+
+.env
